@@ -1,0 +1,1 @@
+INSERT INTO vendor (vendor_id, vendor_mobilenumber) VALUES ('vendor1', '1234567890');
